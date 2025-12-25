@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Membership Plans</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "surface-dark": "#1c3326",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm p-4 pb-2 justify-between">
+<div class="text-[#111418] dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Membership Plans</h2>
+</div>
+<!-- Headline -->
+<div class="flex flex-col items-center justify-center pt-4 px-4 pb-2">
+<h3 class="text-[#111418] dark:text-white tracking-tight text-2xl font-bold leading-tight text-center max-w-sm">
+                Unlock your potential with the right access.
+            </h3>
+</div>
+<!-- Toggle (Monthly/Yearly) -->
+<div class="flex px-4 py-6 justify-center">
+<div class="flex h-12 w-full max-w-md items-center justify-center rounded-xl bg-[#e0e2e0] dark:bg-surface-dark p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm transition-all duration-200 group">
+<span class="truncate text-sm font-semibold text-gray-600 dark:text-gray-300 group-has-[:checked]:text-black dark:group-has-[:checked]:text-background-dark">Monthly</span>
+<input checked="" class="invisible w-0 h-0 absolute" name="billing-cycle" type="radio" value="Monthly"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm transition-all duration-200 group">
+<span class="truncate text-sm font-semibold text-gray-600 dark:text-gray-300 group-has-[:checked]:text-black dark:group-has-[:checked]:text-background-dark">Yearly <span class="text-xs font-normal ml-1 opacity-80">(Save 20%)</span></span>
+<input class="invisible w-0 h-0 absolute" name="billing-cycle" type="radio" value="Yearly"/>
+</label>
+</div>
+</div>
+<!-- Pricing Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-4 pb-8 max-w-6xl mx-auto w-full">
+<!-- Starter Card -->
+<div class="flex flex-col gap-5 rounded-xl border border-gray-200 dark:border-surface-dark bg-white dark:bg-surface-dark p-6 shadow-sm relative overflow-hidden">
+<div class="flex flex-col gap-1">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold leading-tight">Starter</h4>
+<p class="flex items-baseline gap-1 text-gray-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$29</span>
+<span class="text-gray-500 dark:text-gray-400 text-base font-bold leading-tight">/mo</span>
+</p>
+</div>
+<div class="flex flex-col gap-3 flex-1">
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Gym access
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        1 free consultation
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200 opacity-50">
+<span class="material-symbols-outlined" style="font-size: 20px;">close</span>
+                        24/7 Access
+                    </div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-gray-100 dark:bg-white/5 hover:bg-gray-200 dark:hover:bg-white/10 text-gray-900 dark:text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors mt-auto">
+<span class="truncate">Select Starter</span>
+</button>
+</div>
+<!-- Pro Card (Popular) -->
+<div class="flex flex-col gap-5 rounded-xl border-2 border-primary bg-white dark:bg-surface-dark p-6 shadow-lg relative transform md:-translate-y-2 z-10">
+<div class="absolute top-0 right-0 bg-primary text-background-dark text-xs font-bold px-3 py-1 rounded-bl-xl rounded-tr-lg">
+                    Most Popular
+                </div>
+<div class="flex flex-col gap-1 pt-2">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold leading-tight">Pro</h4>
+<p class="flex items-baseline gap-1 text-gray-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$59</span>
+<span class="text-gray-500 dark:text-gray-400 text-base font-bold leading-tight">/mo</span>
+</p>
+</div>
+<div class="flex flex-col gap-3 flex-1">
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        24/7 Access
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        All classes included
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Guest pass included
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Free Wifi &amp; Locker
+                    </div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary hover:bg-primary/90 text-background-dark text-sm font-bold leading-normal tracking-[0.015em] shadow-[0_0_15px_rgba(19,236,91,0.2)] transition-all mt-auto">
+<span class="truncate">Select Pro</span>
+</button>
+</div>
+<!-- Elite Card -->
+<div class="flex flex-col gap-5 rounded-xl border border-gray-200 dark:border-surface-dark bg-white dark:bg-surface-dark p-6 shadow-sm relative">
+<div class="flex flex-col gap-1">
+<h4 class="text-gray-900 dark:text-white text-lg font-bold leading-tight">Elite</h4>
+<p class="flex items-baseline gap-1 text-gray-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$99</span>
+<span class="text-gray-500 dark:text-gray-400 text-base font-bold leading-tight">/mo</span>
+</p>
+</div>
+<div class="flex flex-col gap-3 flex-1">
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Personal Training (2x/mo)
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Unlimited Spa &amp; Sauna
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Custom Nutrition Plan
+                    </div>
+<div class="text-[14px] font-normal leading-normal flex gap-3 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">check</span>
+                        Priority Booking
+                    </div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-gray-100 dark:bg-white/5 hover:bg-gray-200 dark:hover:bg-white/10 text-gray-900 dark:text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors mt-auto">
+<span class="truncate">Select Elite</span>
+</button>
+</div>
+</div>
+<!-- Meta Text -->
+<div class="mt-auto pb-8">
+<p class="text-primary text-sm font-medium leading-normal pb-1 px-4 text-center cursor-pointer hover:underline">
+                Compare all features in detail
+            </p>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-normal leading-normal px-4 text-center">
+                No hidden fees. Cancel anytime.
+            </p>
+</div>
+<div class="h-5 bg-background-light dark:bg-background-dark"></div>
+</div>
+</body></html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Gym App</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "surface-dark": "#1A2C22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for clean horizontal scrolling */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white pb-24">
+<!-- Top Navigation -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md p-4 pb-2 justify-between border-b border-gray-200 dark:border-white/5">
+<button class="text-slate-900 dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">About Us</h2>
+</div>
+<!-- Hero Section -->
+<div class="@container w-full">
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="relative bg-cover bg-center flex flex-col justify-end overflow-hidden bg-gray-200 dark:bg-gray-800 @[480px]:rounded-lg min-h-[400px]" data-alt="Dark moody gym interior with neon green lighting accents" style='background-image: linear-gradient(180deg, rgba(16, 34, 22, 0.00) 0%, rgba(16, 34, 22, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKJ3H9WJ5xVN-qGL8jgcCBB1EwW74_qFUfaVEksPNhyE0dfpWSA7fnr0Es603S77i1SJReNv9QB0NXm7zKza28EFdFctTXJnqQFz1yEHVWd_PM4FkPPiLV9Xb14sBSEgGRTr4Z6ZfaGpqV8qAN_yr7ma1Tz0jdZdCJiYCXlSciLXGTToeaWy7swGUVRN8sGziq488bniU4SumY0jB_5xopDg5MNyBwxCe-qoUEHV_BfAl7YfnOEgw17fM1FnhAaG-EodZm5vGk1IaS");'>
+<div class="flex flex-col p-6 gap-2">
+<span class="inline-flex items-center w-fit rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary backdrop-blur-sm">
+                        Since 2015
+                    </span>
+<h1 class="text-white tracking-tight text-4xl font-extrabold leading-tight">Forging Elite Fitness</h1>
+<p class="text-gray-200 text-lg font-medium leading-relaxed max-w-md">More than just a gym. We are a community dedicated to pushing limits and breaking barriers.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Section -->
+<div class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 shadow-sm">
+<span class="material-symbols-outlined text-primary mb-1">groups</span>
+<p class="text-primary tracking-tight text-2xl font-bold leading-tight">500+</p>
+<p class="text-slate-600 dark:text-gray-400 text-sm font-medium leading-normal">Members</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 shadow-sm">
+<span class="material-symbols-outlined text-primary mb-1">fitness_center</span>
+<p class="text-primary tracking-tight text-2xl font-bold leading-tight">50+</p>
+<p class="text-slate-600 dark:text-gray-400 text-sm font-medium leading-normal">Classes/Wk</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 shadow-sm">
+<span class="material-symbols-outlined text-primary mb-1">schedule</span>
+<p class="text-primary tracking-tight text-2xl font-bold leading-tight">24/7</p>
+<p class="text-slate-600 dark:text-gray-400 text-sm font-medium leading-normal">Access</p>
+</div>
+</div>
+<!-- Philosophy Section -->
+<div class="flex flex-col">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-6">Our Philosophy</h3>
+<div class="px-4">
+<div class="relative overflow-hidden rounded-xl bg-surface-dark shadow-lg">
+<!-- Background Image for Card -->
+<div class="absolute inset-0 bg-cover bg-center z-0 opacity-40" data-alt="Abstract dark metal texture with sweat droplets" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmm6ot5XSqqJLB-84TgsQHcqbw4pHvC9w5y7EN5FcpmGCMOL8fxiFVwJ__l1HdQjc3DKgXH3A9L8N0S-jkWTuddSeuwHEscI_REIy0aW4QVHV8tF9EzWjcIlA4aGR8OwfR7ql-DmhJ-aY4Z3qwjr0_s7JeEus-h9tiO9NE552mRUR-mE9TQI2_4wjUsmqVxQlZWy5GxtjifyTEMHZjbr9XMRixRkF4AlVrk74W_tonY6EMxgBgLGPvfaSC961i_azlhxKv_NB3lcI1");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-transparent z-10"></div>
+<div class="relative z-20 p-6 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<div class="bg-primary/20 p-2 rounded-full text-primary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h4 class="text-white text-lg font-bold">No Ego. Just Work.</h4>
+</div>
+<p class="text-gray-300 text-sm pl-[52px]">We leave pride at the door. Our facility is designed for focus, grinding, and personal improvement.</p>
+</div>
+<div class="h-px bg-white/10 w-full"></div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<div class="bg-primary/20 p-2 rounded-full text-primary">
+<span class="material-symbols-outlined">diversity_3</span>
+</div>
+<h4 class="text-white text-lg font-bold">Community Driven</h4>
+</div>
+<p class="text-gray-300 text-sm pl-[52px]">Join a supportive environment where the last person to finish gets the loudest cheers.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Facilities Carousel -->
+<div class="flex flex-col mt-8">
+<div class="flex items-center justify-between px-4 pb-3">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">The Space</h3>
+<span class="text-primary text-sm font-medium">Swipe →</span>
+</div>
+<div class="flex overflow-x-auto gap-4 px-4 pb-4 scrollbar-hide snap-x">
+<!-- Facility Item 1 -->
+<div class="flex-none w-[280px] snap-center">
+<div class="h-48 rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden group" data-alt="Modern weight room with squat racks and barbells" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAeFUQCAyL8SuRYYkk9KBlEkWW2WvrFqkzEEEXVX-4PeWMzZDKqN5JbyjrhqjdvGji618gBgKW2AtpKFIpK-XxASSbbxjmL13JRa3Zk5fUNm6OiGMBV5ANwA_EFBbp3AWpiRePMJIlpLXkJagrFv8qMLTqgW9gdb17UK8glBQwmzUcmJYNktf--7rGvs0STG108WKJrYtvPjsUNy9Lw-GWD6Jcp_5XjVeUA2Rr9c_KWElr-vcior2tVF14IQQzqZhGBk5KD_D9vqSyn");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white font-bold text-lg">Weight Zone</p>
+<p class="text-gray-300 text-xs">Rouge Racks &amp; Plates</p>
+</div>
+</div>
+</div>
+<!-- Facility Item 2 -->
+<div class="flex-none w-[280px] snap-center">
+<div class="h-48 rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden group" data-alt="Cardio area with treadmills and rowers looking out a window" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBu_Zhr3qAous8m2WRLPYb6dxDjF-qKtMseg6C9S_ltAjfpYVKdz2A0g58lpN0ow2hcZjOzpykRiKVc5bInZR2v9GvJxHd06DuFxop_Vy7hqefk3a_Neiud6QETWbZMBdseVRBUiS0YD4Q9lDULPUCxSfDc5VlA-Dbod_iFaID2iZ3r9e3fEKITwLb1RYJDtqG7SznxHEsRZypuSq7TdPaPnmjBWEbF4KC2Cm0OJQsULmFjUe7EAjegtpbTZqH0BG-2U5LqW5fVjTch");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white font-bold text-lg">Cardio Deck</p>
+<p class="text-gray-300 text-xs">Rowers, Ski-Ergs &amp; Bikes</p>
+</div>
+</div>
+</div>
+<!-- Facility Item 3 -->
+<div class="flex-none w-[280px] snap-center">
+<div class="h-48 rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden group" data-alt="Clean and modern locker room with showers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDaTJkoUu9sR2mdAR0fHK3XkqlZaO2HthjmZZ5iErFwM9h38cRZvAiqTPAZEp32hW_ceAVIUHdQlrzZhh6vulFTvc94Zzc7_Ud-4aeHs2VrZSYcxY6uJ1ff5CPOAkJjqvreULalTWZDtfmizqOCr5L4QBqxReDgQD9Ph_VIn_fxVhur7V6cbsxxQlOTpx9Qu4bfXFxoRqiUAJA08lv6k_uixe-aCPLtDOrZeFiNoc2joPaPHul02ROguh13yNuQ3a8IYMp6GKL9lhOg");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3">
+<p class="text-white font-bold text-lg">Recovery</p>
+<p class="text-gray-300 text-xs">Sauna &amp; Cold Plunge</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Team Grid -->
+<div class="flex flex-col mt-4">
+<h3 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] px-4 pb-4">Meet the Coaches</h3>
+<div class="grid grid-cols-2 gap-4 px-4">
+<!-- Trainer 1 -->
+<div class="flex flex-col gap-2 group">
+<div class="aspect-[3/4] w-full rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden" data-alt="Portrait of a fit male trainer smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBo2VrdtN_7QdG5ivSWaLF_FBj6tblqFFP9OA0m61ic6IuVISWkEiVd26qjvlIDJ-5-aKctaytYtiw5wOuw-Bh9RDRw_HYKkyzkV6WyT0MmYgO232PlTjEY55C4Z7y6LK4rt22VB2xGNiwI0z_PFoAcbD2OBWsUg7oArKYVe2N5XgavyLemc7SoGCTH7Fl8xJIKqmuTOFeFgJVUw6Ro3OnMHPcovviHZckmI-_3hEmYgsBGxs7Iq5PQ7BJSMvAR9uJqvGeIu2H8HNqD");'>
+<div class="absolute top-2 right-2 bg-black/60 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold text-primary uppercase border border-primary/20">
+                        HIIT
+                     </div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white font-bold text-base">Alex Morgan</p>
+<p class="text-slate-500 dark:text-gray-400 text-xs uppercase tracking-wide">Head Coach</p>
+</div>
+</div>
+<!-- Trainer 2 -->
+<div class="flex flex-col gap-2 group">
+<div class="aspect-[3/4] w-full rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden" data-alt="Portrait of a fit female trainer with arms crossed" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1q8mz4a5-pGm7PDg1IIj6hGqeGYn1mT9DycXWE4QdTywxaTkDXZiG34WL-yOHkA9xMzuT577c6174mAt7ywoe_s5Vy-2iZ6PjpA6MK895AiFJZx5JF__euR0YbaL2zxCVXRAuRuyDaPQ66PulGm6tB3OJypG7_J5e0cvMgnxtYuBmaquNbPLq50W168TIuhpVvjoLxjeFE6ZAbHzmTtt1UnnckZS8AXrtJi_JOCRBkrS-WSG85-0NFKVKCtO2zDFRiIyDS8hOGo1P");'>
+<div class="absolute top-2 right-2 bg-black/60 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold text-primary uppercase border border-primary/20">
+                        Strength
+                     </div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white font-bold text-base">Sarah Connor</p>
+<p class="text-slate-500 dark:text-gray-400 text-xs uppercase tracking-wide">Olympic Lifting</p>
+</div>
+</div>
+<!-- Trainer 3 -->
+<div class="flex flex-col gap-2 group">
+<div class="aspect-[3/4] w-full rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden" data-alt="Portrait of a male trainer holding a kettlebell" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA-EkzeWM3UHIvuNSctKYE9AuS6Zo7r979uoNp_V8zrbuWkH4AXNr4VXHhX89YMLQCggObiUZgusWfEesFcQB81Je0w8KmOSzGRUq8KMzAGPfvu0Xjbq0apIL0yEMlHzTsfbMa7XDd3j3F0mfa4fXKOWjX5Rvn9lCVfOocAqjwdDdDb7jyXQ3AkcxWvTBxe6kU2rb8syD6lc0z5LSMNHUndloL6clr_wBkQb0ydEWhqUQo8CxKnTjCmfWwqDze4k0ng1_fZp__fBY1H");'>
+<div class="absolute top-2 right-2 bg-black/60 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold text-primary uppercase border border-primary/20">
+                        Mobility
+                     </div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white font-bold text-base">Marcus Chen</p>
+<p class="text-slate-500 dark:text-gray-400 text-xs uppercase tracking-wide">Yoga &amp; Flow</p>
+</div>
+</div>
+<!-- Trainer 4 -->
+<div class="flex flex-col gap-2 group">
+<div class="aspect-[3/4] w-full rounded-lg bg-gray-800 bg-cover bg-center relative overflow-hidden" data-alt="Portrait of a female trainer coaching a client" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvFgUwapEtsFjjjuZhMogg75dk8q3UBOuPTp3cakshUTJ7qglgMhxP4VoXNaEgb3H5smlA_XsibCwNZEEQ82RTuYjx5oBYFpG5C-2UA6QUVf-3t3b_bgBk16LV05BGxPUpvxvBwg-RduWZftRRIwUYidQdTgoKOATmX5_DBstUjrbjgejd_CkwhT3gHlawK5wInIyv2aI087Oj4nxaxXe6ZYCen5a5AqrBBNdYTs3JElXEoROUQLAnyGqbf1wNW17rVa3MODbiAw_q");'>
+<div class="absolute top-2 right-2 bg-black/60 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold text-primary uppercase border border-primary/20">
+                        Boxing
+                     </div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white font-bold text-base">Elena Rodriguez</p>
+<p class="text-slate-500 dark:text-gray-400 text-xs uppercase tracking-wide">Conditioning</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Location Section -->
+<div class="p-4 mt-4 mb-20">
+<div class="rounded-xl overflow-hidden bg-surface-dark border border-white/5">
+<div class="h-40 w-full bg-cover bg-center relative" data-alt="Map showing gym location in city center" data-location="New York, USA" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMK-NdlF73ChFczXXlGJEARFyMDcqZBi7wrwHt8hhX4RLA4p94_TUzZVURXuRjrfrtTQqDGMA6tyPAOIl77EsTahn2dfIcYuwoyDpvV03A3F6kghYvMjcRM4C24S3CnPbAKeKD8nXCHB9lkSs8cV50HUC_1GNvCAJyUEiiFXY9z3mKTZj6EgMh0_wdiMwMv6qitmnC4j7C7toBlcM2uM6yOS1-gpHxURDtpFismjJRQ0t3z8VfUNqsRKls9atM-8MpEm4twcpz8A-i");'>
+<div class="absolute inset-0 flex items-center justify-center bg-black/20">
+<div class="bg-primary text-background-dark p-2 rounded-full shadow-lg animate-bounce">
+<span class="material-symbols-outlined block">location_on</span>
+</div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-gray-400 mt-0.5">pin_drop</span>
+<div>
+<p class="text-white font-medium">1245 Iron Street</p>
+<p class="text-gray-400 text-sm">Downtown District, City, 90210</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-gray-400 mt-0.5">mail</span>
+<div>
+<p class="text-white font-medium">hello@elitefitness.com</p>
+<p class="text-gray-400 text-sm">Response within 24h</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky CTA -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background-dark via-background-dark to-transparent z-40">
+<button class="w-full bg-primary hover:bg-green-400 text-background-dark font-display font-bold text-lg py-4 rounded-lg shadow-[0_0_20px_rgba(19,236,91,0.3)] transition-all flex items-center justify-center gap-2">
+<span>Join Now</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</body></html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Classes &amp; Schedule</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "surface-dark": "#193322",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-2xl">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-gray-200 dark:border-white/5 p-4 pb-2">
+<div class="flex items-center justify-between">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Schedule</h1>
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-2xl">calendar_month</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 pb-24">
+<!-- Date Selector -->
+<div class="pt-4 pb-2">
+<div class="flex gap-3 px-4 overflow-x-auto no-scrollbar snap-x">
+<!-- Active Day -->
+<button class="flex flex-col h-16 w-14 shrink-0 items-center justify-center gap-1 rounded-xl bg-primary shadow-lg shadow-primary/20 snap-start transition-transform active:scale-95">
+<span class="text-background-dark text-xs font-medium uppercase">Mon</span>
+<span class="text-background-dark text-xl font-bold">12</span>
+</button>
+<!-- Inactive Days -->
+<button class="flex flex-col h-16 w-14 shrink-0 items-center justify-center gap-1 rounded-xl bg-gray-200 dark:bg-surface-dark border border-transparent dark:border-white/5 snap-start transition-transform active:scale-95">
+<span class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase">Tue</span>
+<span class="text-slate-900 dark:text-white text-xl font-bold">13</span>
+</button>
+<button class="flex flex-col h-16 w-14 shrink-0 items-center justify-center gap-1 rounded-xl bg-gray-200 dark:bg-surface-dark border border-transparent dark:border-white/5 snap-start transition-transform active:scale-95">
+<span class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase">Wed</span>
+<span class="text-slate-900 dark:text-white text-xl font-bold">14</span>
+</button>
+<button class="flex flex-col h-16 w-14 shrink-0 items-center justify-center gap-1 rounded-xl bg-gray-200 dark:bg-surface-dark border border-transparent dark:border-white/5 snap-start transition-transform active:scale-95">
+<span class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase">Thu</span>
+<span class="text-slate-900 dark:text-white text-xl font-bold">15</span>
+</button>
+<button class="flex flex-col h-16 w-14 shrink-0 items-center justify-center gap-1 rounded-xl bg-gray-200 dark:bg-surface-dark border border-transparent dark:border-white/5 snap-start transition-transform active:scale-95">
+<span class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase">Fri</span>
+<span class="text-slate-900 dark:text-white text-xl font-bold">16</span>
+</button>
+<button class="flex flex-col h-16 w-14 shrink-0 items-center justify-center gap-1 rounded-xl bg-gray-200 dark:bg-surface-dark border border-transparent dark:border-white/5 snap-start transition-transform active:scale-95">
+<span class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase">Sat</span>
+<span class="text-slate-900 dark:text-white text-xl font-bold">17</span>
+</button>
+</div>
+</div>
+<!-- Filters -->
+<div class="py-2">
+<div class="flex gap-2 px-4 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-slate-900 dark:bg-white text-white dark:text-background-dark text-sm font-semibold leading-normal">
+                        All
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-gray-200 dark:bg-surface-dark text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal border border-transparent dark:border-white/10">
+                        HIIT
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-gray-200 dark:bg-surface-dark text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal border border-transparent dark:border-white/10">
+                        Yoga
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-gray-200 dark:bg-surface-dark text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal border border-transparent dark:border-white/10">
+                        Cardio
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-gray-200 dark:bg-surface-dark text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal border border-transparent dark:border-white/10">
+                        Strength
+                    </button>
+</div>
+</div>
+<!-- Classes List -->
+<div class="flex flex-col gap-4 p-4">
+<!-- Card 1: Available -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-white dark:bg-surface-dark p-3 shadow-sm dark:shadow-none border border-gray-100 dark:border-white/5">
+<!-- Image & Status -->
+<div class="relative h-36 w-full rounded-xl bg-cover bg-center overflow-hidden" data-alt="Group of people doing high intensity interval training in a modern gym" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDNdtST3St6Qtkn1NdwIryzVsftJ-XmPW8Z_e_Nv3oY78F-M0RTrPYamsYvCa8TmWf7yfpljAXohh6UDENlWMBwyIQH_VLjvFAg-fUCzMTASxTmhThMGJeFIpO_X4NOqs_lNbeNmaF8efXi2HFwLad8tdIq9RlaiIFUrgwg2ZpxbxmeJWudbmegVRDwUy2X1_ZW_-ULbryu8codpNexRVfQG0RkwWSwLhCUJof6g5eGsAZ2RTF-uZP9PuNbWai4KOdiR2exCZ_sDayk");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute top-2 left-2 flex gap-1">
+<span class="px-2 py-1 rounded-md bg-black/50 backdrop-blur-sm text-xs font-bold text-primary border border-primary/30">
+                                High Intensity
+                            </span>
+</div>
+<div class="absolute bottom-2 left-3">
+<p class="text-white text-lg font-bold leading-tight">Morning HIIT</p>
+</div>
+</div>
+<!-- Details -->
+<div class="flex items-center justify-between gap-2 px-1">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-slate-600 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-medium">07:00 AM - 08:00 AM</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-gray-300 bg-cover bg-center" data-alt="Portrait of trainer Sarah J" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxQFO6vQWnDROaBWaegI23cnaXFNPgZyBCpotSFBVP2ryFvw6XwVxNRH6QyPbXngxjcqFUUvMLGfm6ZL7rbwVFMSly1x7gsHH2hsfUoY0CMjj1hJKV3gCeIoH3bEvSwhvUCg9hxTU_RIBkxKiP-lAoJ0QvPe6eVxE5Jq7yNZ1BKeQ69CzBp8ADcDPa5xiELZpzVhU6oU69JM0JbWTjoPH60pgxL--Qos0QWCz8sizquRDHdXfnUU589Ttag50V6cxupWkowDofeeUr")'></div>
+<span class="text-sm text-slate-500 dark:text-gray-400">Sarah J.</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-xs font-bold text-primary">4 spots left</span>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary px-5 text-sm font-bold text-background-dark shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                                Book
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 2: Waitlist -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-white dark:bg-surface-dark p-3 shadow-sm dark:shadow-none border border-gray-100 dark:border-white/5 opacity-90">
+<div class="relative h-36 w-full rounded-xl bg-cover bg-center overflow-hidden grayscale-[30%]" data-alt="Woman in a yoga pose stretching on a mat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDI9Agbbo49oN1hOW3niM0AJltaM7Z3-qKVozkhg5STCfFIM7p_pdsdhSQI2OckGrcm7uv-yyHRbkPtf3hgkLj2yAnYMz719NQzjl9N50ZO3wmOrAK6fy16yn4JC8bmNdMOUQJJZYA5wtw4Lpg402qOXetv3twr_ApS3wKKlz3TJNs-S6gy6MSn_0VXZlaEpDEVlNezzKBZ3P32eq_UJSfy2uaa_2rKkHI43HUp9Z6m-pkf8AGjTBjJdunBsDGbklMnH19Ldltene1O");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute top-2 left-2">
+<span class="px-2 py-1 rounded-md bg-black/50 backdrop-blur-sm text-xs font-bold text-white border border-white/20">
+                                Moderate
+                            </span>
+</div>
+<div class="absolute bottom-2 left-3">
+<p class="text-white text-lg font-bold leading-tight">Power Yoga</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 px-1">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-slate-600 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-medium">09:00 AM - 10:00 AM</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-gray-300 bg-cover bg-center" data-alt="Portrait of trainer Mike T" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0YRuCCq3oYb5x3OX2K2-W0wdk0L-o9bULFebx3FvO9Q1itbypobKnEZSYN11qietL73vfjjn8OPN87W7hrFiFNaV_2xv32W-Q6m2MbffSRwI9pWbbEiSzaBzbwHKwzXYK9ZSL4myAoi4hTWx1RjuGMdd0XQhrOPvXhZSMaldzoY5mFf_7VHqekE0CblOYhbnvksmh-x9PUDSmJYyeYqACXTVCx8mfCKKZEzwqDtet2yatecI-LXmnYKhp4Cpqg8Me5IO2uOkde3cu")'></div>
+<span class="text-sm text-slate-500 dark:text-gray-400">Mike T.</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-xs font-medium text-orange-400">Class Full</span>
+<button class="flex h-9 items-center justify-center rounded-lg border border-slate-300 dark:border-gray-600 bg-transparent px-4 text-sm font-medium text-slate-700 dark:text-gray-300 active:scale-95 transition-transform">
+                                Waitlist
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 3: Open -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-white dark:bg-surface-dark p-3 shadow-sm dark:shadow-none border border-gray-100 dark:border-white/5">
+<div class="relative h-36 w-full rounded-xl bg-cover bg-center overflow-hidden" data-alt="People lifting barbells in a crossfit gym environment" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBa8RcJZzY8LbroWQN05TuYheLd0WMFHnfahn08psxl1RWZ-KH9qyaaNOeUwGXzVHvDFXJzzC2vR_Z7qeLUKQ_SrszkEsrB_P2LpmwtRceRHDayjbbV1wVGWIdhGa_1nu3oVDzPaXT_qrMZRDHjl2jdWJEKk4yYKWFn3jPci5PodXlL1nn5Qh-T_yE9us7mhvZR9B_V7WR7XpgUv00cxunN00fFBOaYiiC1H74ifLtg_Kh6KMXO6-WOPQhMTi7M7XtwxVqJ8nlNop9Y");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute top-2 left-2">
+<span class="px-2 py-1 rounded-md bg-black/50 backdrop-blur-sm text-xs font-bold text-primary border border-primary/30">
+                                High Intensity
+                            </span>
+</div>
+<div class="absolute bottom-2 left-3">
+<p class="text-white text-lg font-bold leading-tight">CrossFit Basics</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 px-1">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-slate-600 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-medium">05:30 PM - 06:30 PM</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-gray-300 bg-cover bg-center" data-alt="Portrait of trainer Jenny L" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmBleRdLmD4pN8fPT0P6u3TVDKhsKS7qArVYeJdBpI5DVV7AgBmdzAY_Ty6I01BpLpMNMcvbxlTfrb19kBzkhH0d018QuTYlkdcUyUdbeA4A3wMdPktz5mDEqc6faTsTqVPsI2T1mLKR1jb1w97QMxPx5bybgAb5pV7iz38AhpLtO2DtgqgF5xJ96JAZ8um-Tqbu5KZ0lJRTX1DNKDoEZJ2Z8BJsDs6F33WwHJOFeS6LeyKDt3dbH2zkZlNfbgl1wDUDpanUUVJMhO")'></div>
+<span class="text-sm text-slate-500 dark:text-gray-400">Jenny L.</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-xs font-bold text-primary">Open</span>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary px-5 text-sm font-bold text-background-dark shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                                Book
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 4: Strength -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-white dark:bg-surface-dark p-3 shadow-sm dark:shadow-none border border-gray-100 dark:border-white/5">
+<div class="relative h-36 w-full rounded-xl bg-cover bg-center overflow-hidden" data-alt="Man lifting heavy dumbbells in a dark gym" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLfW-ADfgetkeKowBsvnP1Z9Gll3n5wG9daZWwNTUQkQ31Me9_DSvWHFCurbfUoed6dRjAZVPGxHK3ZRAtM008Yowqvbm4TfsnvG3BCvIxoPJzHW8eGvqSHOn6UdTySkoXjwoUqCr1DcAjpVt6i4KH2XN4zklR3y81D7bFQRN2xPIw7wZCMa3RljGxWwyIUn_gTDJjmm58BGCbTem-YdjzZWkc-De0Y2AUkj6k4MurF1ifZwu1-y7HWjN1Zrd3yjnCVTp0evU9NhkZ");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute top-2 left-2">
+<span class="px-2 py-1 rounded-md bg-black/50 backdrop-blur-sm text-xs font-bold text-primary border border-primary/30">
+                                Advanced
+                            </span>
+</div>
+<div class="absolute bottom-2 left-3">
+<p class="text-white text-lg font-bold leading-tight">Strength Training</p>
+</div>
+</div>
+<div class="flex items-center justify-between gap-2 px-1">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-slate-600 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="font-medium">07:00 PM - 08:00 PM</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-gray-300 bg-cover bg-center" data-alt="Portrait of trainer Alex R" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDE2OT59TVUmH6ooEQfLfiZNmubT8qwaF5gbk_jwFnmXzAtQzcJP0Y8TLrbmyOoWvERsBNeS2xnlMBMrPyGuPBZ73FnXVEZmeUz9AzcVwq5NLOW6OoqCDw9_qxbu6ettFzsUKEcjqnhhALTcKBEPAosd21WZajiBg1ttQdowkGIbF_-8aIVR_vfQL7OP6Hwd9rDFiXsM1nz8ZZH_oE9N6nOdd9yImgdbSA8GzhhpzI7y-V4iETdegzGKNYaNHuUv_PZMjBSoEjdbmub")'></div>
+<span class="text-sm text-slate-500 dark:text-gray-400">Alex R.</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-xs font-bold text-primary">8 spots left</span>
+<button class="flex h-9 items-center justify-center rounded-lg bg-primary px-5 text-sm font-bold text-background-dark shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+                                Book
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 mx-auto max-w-md bg-white dark:bg-background-dark border-t border-gray-200 dark:border-white/5 pb-5 pt-2 px-2">
+<div class="flex items-end justify-around">
+<button class="flex flex-col items-center gap-1 p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-primary">
+<span class="material-symbols-outlined fill-current">calendar_month</span>
+<span class="text-[10px] font-bold">Schedule</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-[10px] font-medium">Trainers</span>
+</button>
+<button class="flex flex-col items-center gap-1 p-2 text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+</nav>
+</div>
+</body></html>

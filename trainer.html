@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trainers Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "surface-dark": "#193322",
+                        "text-secondary": "#92c9a4",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for horizontal chips */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white overflow-x-hidden antialiased">
+<!-- Mobile Container -->
+<div class="relative mx-auto min-h-screen w-full max-w-md bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden flex flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 flex items-center justify-between bg-background-dark/95 backdrop-blur-md p-4 pb-2 border-b border-white/5">
+<button class="text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">
+                Expert Trainers
+            </h1>
+</header>
+<!-- Search & Filter Section -->
+<div class="px-4 py-4 space-y-4">
+<!-- Search Bar -->
+<label class="flex flex-col h-12 w-full shadow-sm">
+<div class="flex w-full flex-1 items-stretch rounded-lg bg-surface-dark group focus-within:ring-1 focus-within:ring-primary/50 transition-all">
+<div class="text-text-secondary flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<input class="flex w-full min-w-0 flex-1 bg-transparent border-none text-white placeholder:text-text-secondary/70 px-2 text-base font-normal focus:outline-0 focus:ring-0 h-full" placeholder="Find by name or style..." value=""/>
+</div>
+</label>
+<!-- Chips (Horizontal Scroll) -->
+<div class="flex gap-3 overflow-x-auto hide-scrollbar pb-1">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary text-background-dark px-4 transition-transform active:scale-95">
+<span class="text-sm font-bold">All</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark border border-white/5 px-4 transition-transform active:scale-95 hover:bg-surface-dark/80">
+<span class="text-white text-sm font-medium">Strength</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark border border-white/5 px-4 transition-transform active:scale-95 hover:bg-surface-dark/80">
+<span class="text-white text-sm font-medium">Yoga</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark border border-white/5 px-4 transition-transform active:scale-95 hover:bg-surface-dark/80">
+<span class="text-white text-sm font-medium">HIIT</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark border border-white/5 px-4 transition-transform active:scale-95 hover:bg-surface-dark/80">
+<span class="text-white text-sm font-medium">Cardio</span>
+</button>
+</div>
+</div>
+<!-- Main Content: Trainer Cards List -->
+<main class="flex-1 flex flex-col gap-5 px-4 pb-24 overflow-y-auto">
+<!-- Card 1 -->
+<div class="@container">
+<div class="flex flex-col rounded-xl overflow-hidden shadow-lg bg-surface-dark border border-white/5 group">
+<!-- Image Area -->
+<div class="relative w-full aspect-[4/3] bg-gray-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Athletic male trainer lifting weights in a gym setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCI28wSk0lQyu7bE_TCOT59Kl9UzgeYwr7q9jurziMOG2qYgWny66NZgENHqyuHI_tXPpRAIgVFV9IwOKrGy5eJUl5Q5lMFQIIJN-c5OWLFMfP0bJdZ0S1EV5tUfYBM1nGcZAM86A02XFYRssHNNp4MIAqclLqxG_-Hf2Ibl0BQxRWN0dC7ChNtW0TSfuSMPZ2hdVAmjgEI9bbGMWI_VRbMjnd4hO01KXclJOwVfUmO-xXo-0Wg515_tSsgRStvkrYFLeu2PJ3vg2Sm");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent opacity-90"></div>
+<!-- Floating Badge -->
+<div class="absolute top-3 right-3 bg-black/60 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10 flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[16px]">star</span>
+<span class="text-xs font-bold text-white">4.9</span>
+</div>
+</div>
+<!-- Content Area -->
+<div class="flex flex-col p-4 -mt-12 relative z-10">
+<div class="flex items-center gap-2 mb-1">
+<div class="size-2 rounded-full bg-primary animate-pulse"></div>
+<p class="text-primary text-xs font-bold uppercase tracking-wider">2 slots left today</p>
+</div>
+<h3 class="text-white text-xl font-bold leading-tight mb-1">Alex Rivera</h3>
+<p class="text-text-secondary text-sm font-normal mb-4">Strength &amp; Conditioning Specialist</p>
+<div class="flex items-center justify-between gap-3 mt-auto">
+<div class="flex flex-col">
+<span class="text-xs text-white/50">Experience</span>
+<span class="text-sm font-medium text-white">8 Years</span>
+</div>
+<button class="flex-1 max-w-[160px] h-10 bg-primary hover:bg-primary/90 active:bg-primary/80 text-background-dark text-sm font-bold rounded-lg flex items-center justify-center gap-2 transition-colors">
+                                Book Session
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="@container">
+<div class="flex flex-col rounded-xl overflow-hidden shadow-lg bg-surface-dark border border-white/5 group">
+<div class="relative w-full aspect-[4/3] bg-gray-800">
+<div class="absolute inset-0 bg-cover bg-top transition-transform duration-500 group-hover:scale-105" data-alt="Female yoga instructor doing a pose in a studio" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgpcF8MpfX8SELxwXTUiOn3-ZTc25LDBoQ3j-Oxd5YrsKA0dMKrST1OdukOsLUptnV6wxYo43gY8IBsdRbIni4pXw__XU0C3Ow1z4kSbtTA5gMmu13QZ4T3G_j68fCO2uri8Vh9Imh-nQKXBciDeUmn4kGMyaJsmo-08aOTyTdQJJ_MVG6ZCpRPJRew6-sPA84u0o718UgsfkBiRB3FxfSTxDtuWuOJmK3w_g0lsxm_aYnfJnT9wYJaG9AEhccfeD-Q33-DPoePhvh");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent opacity-90"></div>
+<!-- Floating Badge -->
+<div class="absolute top-3 right-3 bg-black/60 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10 flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[16px]">star</span>
+<span class="text-xs font-bold text-white">5.0</span>
+</div>
+</div>
+<div class="flex flex-col p-4 -mt-12 relative z-10">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-text-secondary text-[14px]">calendar_today</span>
+<p class="text-text-secondary text-xs font-medium uppercase tracking-wider">Available tomorrow</p>
+</div>
+<h3 class="text-white text-xl font-bold leading-tight mb-1">Sarah Jenkins</h3>
+<p class="text-text-secondary text-sm font-normal mb-4">Yoga &amp; Mobility Coach</p>
+<div class="flex items-center justify-between gap-3 mt-auto">
+<div class="flex flex-col">
+<span class="text-xs text-white/50">Experience</span>
+<span class="text-sm font-medium text-white">5 Years</span>
+</div>
+<button class="flex-1 max-w-[160px] h-10 bg-primary hover:bg-primary/90 active:bg-primary/80 text-background-dark text-sm font-bold rounded-lg flex items-center justify-center gap-2 transition-colors">
+                                Book Session
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="@container">
+<div class="flex flex-col rounded-xl overflow-hidden shadow-lg bg-surface-dark border border-white/5 group">
+<div class="relative w-full aspect-[4/3] bg-gray-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Intense male trainer with boxing gloves" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABV-deqR9e5d1Wh_3EyEYtumhMkhvP6ijQVXquXYJUBrWixx8KPoK8aZm1CFCNqhkxw21-a2HYneEeL219LbZsLLFlBxTAF3yhk3Cc-2Gu4jBYFE3uvWZ7HLHfhISsghYMnUidNkOBvwMv5lOq6XFL8nCqpHanZs_PNDLmN25U0IGJ0kfnGiraEzvjBYTJougYcdIkAF0XFw-GiWXrLyaT9gikwtuvlYSoIDR4o1b-Kvx6XhYnW2gT9MmkjqJAte6Q_JYmcjtoSe3Z");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark via-transparent to-transparent opacity-90"></div>
+<!-- Floating Badge -->
+<div class="absolute top-3 right-3 bg-black/60 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10 flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[16px]">star</span>
+<span class="text-xs font-bold text-white">4.8</span>
+</div>
+</div>
+<div class="flex flex-col p-4 -mt-12 relative z-10">
+<div class="flex items-center gap-2 mb-1">
+<div class="size-2 rounded-full bg-primary animate-pulse"></div>
+<p class="text-primary text-xs font-bold uppercase tracking-wider">1 slot left today</p>
+</div>
+<h3 class="text-white text-xl font-bold leading-tight mb-1">Marcus Thorne</h3>
+<p class="text-text-secondary text-sm font-normal mb-4">HIIT &amp; Boxing Pro</p>
+<div class="flex items-center justify-between gap-3 mt-auto">
+<div class="flex flex-col">
+<span class="text-xs text-white/50">Experience</span>
+<span class="text-sm font-medium text-white">12 Years</span>
+</div>
+<button class="flex-1 max-w-[160px] h-10 bg-primary hover:bg-primary/90 active:bg-primary/80 text-background-dark text-sm font-bold rounded-lg flex items-center justify-center gap-2 transition-colors">
+                                Book Session
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="sticky bottom-0 z-30 flex items-center justify-between bg-surface-dark/95 backdrop-blur-md border-t border-white/5 px-6 py-3 pb-6">
+<button class="flex flex-col items-center gap-1 text-text-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">fitness_center</span>
+<span class="text-[10px] font-medium">Classes</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[24px] fill-current">group</span>
+<span class="text-[10px] font-medium">Trainers</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-text-secondary hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</nav>
+<!-- Floating Action Button (Optional per plan) -->
+<button class="absolute bottom-24 right-4 shadow-xl shadow-primary/20 bg-primary text-background-dark rounded-full size-14 flex items-center justify-center hover:scale-105 active:scale-95 transition-all z-20">
+<span class="material-symbols-outlined text-[28px]">smart_toy</span>
+</button>
+</div>
+</body></html>
